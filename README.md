@@ -1,2 +1,3 @@
 # ml-labs
-Machine learning fundamentals and academic labs.
+
+My academic machine learning labs and exercises.
